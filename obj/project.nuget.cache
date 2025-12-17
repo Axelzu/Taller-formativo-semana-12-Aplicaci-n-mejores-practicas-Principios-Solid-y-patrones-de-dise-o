@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "iw86NZ2Cq1s=",
+  "success": true,
+  "projectFilePath": "D:\\repositorios\\Best-Practices-Udla-Workshop\\BestPractices\\Best Practices.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexa\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.10.13\\microsoft.visualstudio.azure.containers.tools.targets.1.10.13.nupkg.sha512"
+  ],
+  "logs": []
+}

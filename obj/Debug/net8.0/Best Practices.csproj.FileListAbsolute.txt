@@ -1,0 +1,31 @@
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\appsettings.Development.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\appsettings.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.staticwebassets.runtime.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.staticwebassets.endpoints.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.exe
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.deps.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.runtimeconfig.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\net8.0\Best Practices.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.GeneratedMSBuildEditorConfig.editorconfig
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.AssemblyInfoInputs.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.AssemblyInfo.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.csproj.CoreCompileInputs.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.MvcApplicationPartsAssemblyInfo.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.RazorAssemblyInfo.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.RazorAssemblyInfo.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.sourcelink.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\scopedcss\bundle\Best Practices.styles.css
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\staticwebassets.build.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\staticwebassets.development.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\refint\Best Practices.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\Best Practices.genruntimeconfig.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\net8.0\ref\Best Practices.dll

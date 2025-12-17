@@ -1,0 +1,41 @@
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\appsettings.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.exe
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.deps.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.runtimeconfig.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.runtimeconfig.dev.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.Views.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\bin\Debug\netcoreapp3.1\Best Practices.Views.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.GeneratedMSBuildEditorConfig.editorconfig
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.AssemblyInfoInputs.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.AssemblyInfo.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.csproj.CoreCompileInputs.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.MvcApplicationPartsAssemblyInfo.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.RazorAssemblyInfo.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.RazorAssemblyInfo.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.sourcelink.json
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.TagHelpers.input.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.TagHelpers.output.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.RazorCoreGenerate.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\Home\Index.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\Home\Privacy.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Error.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\_ViewImports.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Razor\Views\_ViewStart.cshtml.g.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.RazorTargetAssemblyInfo.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.RazorTargetAssemblyInfo.cs
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.Views.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\Best Practices.StaticWebAssets.Manifest.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\Best Practices.StaticWebAssets.Pack.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.Best Practices.Microsoft.AspNetCore.StaticWebAssets.props
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.build.Best Practices.props
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.buildMultiTargeting.Best Practices.props
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\staticwebassets\msbuild.buildTransitive.Best Practices.props
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.dll
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.pdb
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Practices.genruntimeconfig.cache
+D:\repositorios\Best-Practices-Udla-Workshop\BestPractices\obj\Debug\netcoreapp3.1\Best Pra.5E0A3705.Up2Date

@@ -1,0 +1,35 @@
+﻿@model IEnumerable<Best_Practices.Models.Vehicle>
+
+@{
+    ViewData["Title"] = "Vehicles";
+}
+
+<h2>Vehicles</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Brand</th>
+            <th>Model</th>
+            <th>Color</th>
+            <th>Year</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var vehicle in Model)
+        {
+            <tr>
+                <td>@vehicle.Brand</td>
+                <td>@vehicle.Model</td>
+                <td>@vehicle.Color</td>
+                <td>@vehicle.Year</td>
+                <td>@vehicle.DefaultProperties</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="AddMustang" class="btn btn-primary">Add Mustang</a>
+<a asp-action="AddExplorer" class="btn btn-secondary">Add Explorer</a>
+<a asp-action="AddEscape" class="btn btn-success">Add Escape</a>
